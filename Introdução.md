@@ -1,4 +1,4 @@
-INTRODUÇÃO:
+Introdução:
 
 O desenvolvimento de sistemas é a área da tecnologia voltada para a criação 
 de programas e aplicativos que auxiliam empresas e pessoas em suas atividades 
