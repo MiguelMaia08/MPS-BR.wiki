@@ -1,4 +1,4 @@
-VANTAGENS E COMPARATIVO (MPS.BR VS. CMMI) 
+Vantagens e comparativo (MPS.BR VS. CMMI) 
 
 A adoção do modelo MPS.BR traz benefícios estratégicos imediatos, especialmente 
 para o ecossistema de tecnologia brasileiro. A principal vantagem reside no 
